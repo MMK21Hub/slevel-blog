@@ -101,6 +101,7 @@ With that said, if you want to take inspiration from my setup, please do, and me
     ```bash
     40 * * * * cd /mnt/data/home-assistant/data && /usr/local/bin/git-sync 2>&1 | logger -t git-sync-root
     ```
+21. Add `cgroup_enable=memory` to `/boot/firmware/cmdline.txt` so that Docker can limit containers' memory use
 
 ## Part 2: Bringing it online
 
