@@ -1,23 +1,17 @@
 ---
-title: Raspberry Pi 5 deployment guide
+title: Tau deployment guide
 layout: page
 ---
 
-## Network registration
-
-Before the Pi can gain full network access, it needs to be added as a Hallnet device using the university's web service. You'll need the Pi's MAC address, which should be shown if you boot the Pi with no bootable media and connect it to a display.
-
-Of course, if you are deploying this setup outside of university accommodation, you can skip this step.
-
 ## OS Installation
 
-1. Flash the latest version of Ubuntu Server onto a microSD card using Raspberry Pi Imager. Add the following customization options:
-   - Hostname: `pi5` (or another hostname)
-   - Username: `mish` (or another username) and a password of your choice
-   - Set time zone and keyboard layout
-   - Enable SSH with public-key authentication only
-2. Insert the microSD card into the Pi, connect power and network cables
-3. SSH into the Pi to perform the rest of the setup
+1. Set up Ubuntu Server 26.04 LTS (or a newer version if you're from the future) with:
+   - Hostname: `tau` (or another hostname)
+   - User account: `mish` (or another username) with a password of your choice, in the `sudoers` group
+   - Set time zone (probably `Europe/London`) and keyboard layout
+   - Enable SSH for `mish` with public-key authentication only
+
+Then connect via SSH to perform the rest of the
 
 ### Update packages
 
@@ -119,9 +113,9 @@ Check that the host has appeared on the [Tailscale dashboard](https://login.tail
    sudo tailscale up --advertise-exit-node
    ``` -->
 
-## Install UniFi OS Server
+<!-- ## Install UniFi OS Server
 
-Follow the Linux instructions at [Self-Hosting UniFi - help.ui.com](https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi)
+Follow the Linux instructions at [Self-Hosting UniFi - help.ui.com](https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi) -->
 
 ## Setting up SMB mounts (`fstab`)
 
