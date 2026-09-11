@@ -4,6 +4,7 @@ layout: post
 tags: microblog
 date: 2026-09-11 T19:11:03 +01:00
 updated:
+excerpt: The first microblog (hopefully not the last?)
 ---
 
 <details>
