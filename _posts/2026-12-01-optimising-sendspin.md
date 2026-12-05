@@ -53,7 +53,7 @@ Through some trail-and-error, I found that 30,000 bytes (30 KB) was the highest 
 
 Of course, massively shrinking the buffer makes the speaker quite a bit more sensitive to blips in the Wi-Fi/audio streaming connection, but I managed to eliminate all the stuttering I observed with some other config changes (detailed below).
 
-## More tweaks
+## The rest of the tweaks
 
 ### Sendspin sample rate
 
