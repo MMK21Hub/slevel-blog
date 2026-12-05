@@ -11,11 +11,11 @@ Happy 5th of December! Instead of Advent of Code, it's time to dive into what I'
 
 ## Cube Clock
 
-A while back I repurposed an old talking clock called a Cube Clock into a Wi-Fi-connected ESPHome-based smart speaker. [Here's what it originally looked like](../assets/2026-12-01-cube-clock.png) (image credit to _Complete Care Shop_) and here's what it looks like now:
+A while back I repurposed an old talking clock called a Cube Clock into a Wi-Fi-connected ESPHome-based smart speaker. [Here's what it originally looked like](/assets/2026-12-01-cube-clock.png) (image credit to _Complete Care Shop_) and here's what it looks like now:
 
-![Photo of the front of the my Cube Clock](../assets/2026-12-05-my-cube-clock-front.png)
+![Photo of the front of the my Cube Clock](/assets/2026-12-05-my-cube-clock-front.png)
 
-![Photo of the rear of my Cube Clock, with electronics exposed](../assets/2026-12-05-my-cube-clock-back.png)
+![Photo of the rear of my Cube Clock, with electronics exposed](/assets/2026-12-05-my-cube-clock-back.png)
 
 ## Sendspin
 
