@@ -51,6 +51,18 @@ minima:
 header_pages:
   - posts.md
   - infradocs/index.md
+
+collections:
+  unlisted: # Unlisted posts, e.g. drafts that I want to share but not publish
+    output: true
+    permalink: /unlisted/:title/
+
+defaults:
+  - scope:
+      path: "unlisted/**/*"
+    values:
+      sitemap: false
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
