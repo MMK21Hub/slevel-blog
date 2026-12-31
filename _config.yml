@@ -19,20 +19,18 @@
 # in the templates via {{ site.myvariable }}.
 
 # Branding
-title: Slevel blog
+title: Mish's blog
 tagline: Yet another techy blog
 description: >-
-  Yet another techy blog on the internet. You'll find information and updates about my
-  homelab infrastructure, as well as general programming posts. That is, if I can be
-  bothered to write them.
-
+  Hi! I'm Mish, and I (sometimes) write about whatever technological nonsense I'm working on.
+  Expect Linux, homelab infrastructure, web dev and ESP32s. Thanks for stopping by :3
 # Website stuff
-baseurl: "/" # the subpath of your site, e.g. /blog
-url: "https://blog.slevel.xyz" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/"
+url: "https://blog.slevel.xyz"
 
 # Contact
 author:
-  name: MMK21
+  name: Mish
   email: hi@slevel.xyz
 github_username: MMK21Hub
 source_code_url: https://github.com/MMK21Hub/slevel-blog
