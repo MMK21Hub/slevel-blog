@@ -10,5 +10,6 @@ I run a homelab with a couple of Raspberry Pis and a couple of mini PCs. If you'
 
 - 4️⃣ [Raspberry Pi 400](./rpi)
 - ☀️ [Sunny Pi](./sunny-pi)
-- 🏙️ [Megabase](megabase/index.md)
+- 🏙️ [Megabase](./megabase)
   - [tau](./pi5)
+  - [prodesk](./prodesk)
